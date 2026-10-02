@@ -10,12 +10,25 @@ in
     settings = {
       format = builtins.concatStringsSep "" [
         " "
+
+        # left
+        "$username"
+        "$hostname"
         "$directory"
-        # "$hostname"
-        # "$localip"
-        # "$git"
         "$custom"
+
+        # middle
+        "$bun"
+        "$zig"
+        "$rust"
+        "$golang"
+        "$nodejs"
+
+        # right
+        "$sudo"
         "$cmd_duration"
+
+        # extra
         "$line_break"
         "$jobs"
         "$battery"
