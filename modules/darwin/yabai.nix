@@ -56,6 +56,7 @@ in
       yabai -m rule --add label="System Settings" app="^System Settings$" manage=off
       yabai -m rule --add label="Activity Monitor" app="^System Settings$" manage=off
       yabai -m rule --add app="^Steam$" manage=off
+      yabai -m rule --add app="^Godot$" manage=off
       yabai -m rule --add app="^RIFT Intel Fusion Tool$" manage=off
 
       # Spaces
