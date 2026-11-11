@@ -11,6 +11,9 @@
   # Random stuff I want on foldy-arm
   environment.systemPackages = with pkgs; [
     mumble
+
+    dotnet-sdk_10
+    omnisharp-roslyn
   ];
 
   homebrew = {

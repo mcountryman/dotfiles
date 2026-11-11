@@ -8,6 +8,7 @@
     ./lsp-ai.nix
     ./lsp-spellcheck.nix
 
+    ./language-csharp.nix
     ./language-git.nix
     ./language-hcl.nix
     ./language-jinja.nix
