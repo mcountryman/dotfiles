@@ -20,10 +20,12 @@
       monospace = {
         # name = "SpaceMono Nerd Font";
         # package = pkgs.nerd-fonts.space-mono;
-        name = "IosevkaTerm Nerd Font";
-        package = pkgs.nerd-fonts.iosevka-term;
+        # name = "IosevkaTerm Nerd Font";
+        # package = pkgs.nerd-fonts.iosevka-term;
         # name = "ProggyClean Nerd Font";
         # package = pkgs.nerd-fonts.proggy-clean-tt;
+        name = "DepartureMono Nerd Font";
+        package = pkgs.nerd-fonts.departure-mono;
       };
 
       sizes = {
