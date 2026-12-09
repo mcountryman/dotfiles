@@ -19,6 +19,7 @@
     ./language-toml.nix
     ./language-typst.nix
     ./language-yaml.nix
+    ./language-wgpu.nix
   ];
 
   home.packages = [

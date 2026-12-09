@@ -1,5 +1,9 @@
 { pkgs, ... }:
 {
+  home.packages = with pkgs; [
+    clippy
+  ];
+
   programs.helix.languages = {
     language = [
       {
@@ -15,10 +19,6 @@
           "rust-analyzer"
         ];
       }
-    ];
-
-    home.packages = with pkgs; [
-      clippy
     ];
 
     language-server.rust-analyzer = {
