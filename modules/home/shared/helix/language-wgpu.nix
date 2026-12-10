@@ -15,6 +15,11 @@
           tab-width = 2;
           unit = " ";
         };
+        language-servers = [
+
+          "spellcheck"
+          "wgsl-analyzer"
+        ];
       }
       {
         name = "wesl";
@@ -25,11 +30,15 @@
         };
 
         grammar = "wesl";
-        language-servers = [ "wgsl-analyzer" ];
+        language-servers = [
+
+          "spellcheck"
+          "wgsl-analyzer"
+        ];
       }
     ];
 
-    grammars = [
+    grammar = [
       {
         name = "wesl";
         source = {
