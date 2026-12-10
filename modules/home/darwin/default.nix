@@ -4,6 +4,6 @@
     stylix.homeModules.stylix
     (import ../shared inputs)
     ./ghostty.nix
-    ./alacritty.nix
+    # ./alacritty.nix
   ];
 }
