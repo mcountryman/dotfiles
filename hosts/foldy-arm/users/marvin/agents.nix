@@ -19,7 +19,7 @@ in
 {
   home.file = {
     ".agents".source = mkOutOfStoreSymlink "${userDir}/agents";
-    ".claude".source = mkOutOfStoreSymlink "${userDir}/claude";
+    # ".claude".source = mkOutOfStoreSymlink "${userDir}/claude";
     ".config/opencode".source = mkOutOfStoreSymlink "${userDir}/opencode";
 
     ".npmrc".text = ''
@@ -35,8 +35,9 @@ in
   home.packages = with pkgs; [
     nodejs
 
+    llm-agents.claude-code
     (mkAgentWrapper "pi" (getExe llm-agents.pi))
-    (mkAgentWrapper "claude" (getExe llm-agents.claude-code))
+    # (mkAgentWrapper "claude" (getExe llm-agents.claude-code))
     (mkAgentWrapper "opencode" (getExe llm-agents.opencode))
   ];
 }

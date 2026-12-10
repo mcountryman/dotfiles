@@ -7,7 +7,7 @@
 
 nixpkgs.lib.composeManyExtensions [
   # helix.overlays.default
-  llm-agents.overlays.default
+  llm-agents.overlays.shared-nixpkgs
 
   # (import ./<name> ...)
   (import ./btop.nix)
