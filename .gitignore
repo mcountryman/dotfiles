@@ -3,3 +3,21 @@
 .opencode/
 docs/superpowers
 result
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Nix
+result-*
