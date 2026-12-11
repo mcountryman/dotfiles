@@ -12,6 +12,7 @@
     nerd-fonts.departure-mono
 
     nerd-fonts.space-mono
+
     # -
   ];
 }

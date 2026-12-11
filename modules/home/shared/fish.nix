@@ -9,6 +9,7 @@
     shellAliases = {
       "ls" = "exa";
       "la" = "exa -la";
+      "claude" = "nix run github:numtide/llm-agents.nix#claude-code --";
     };
 
     interactiveShellInit = ''
