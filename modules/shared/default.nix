@@ -15,6 +15,7 @@
     systemPackages = with pkgs; [
       git
       btop
+      just
     ];
   };
 }
