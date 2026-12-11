@@ -15,7 +15,9 @@
     systemPackages = with pkgs; [
       git
       btop
+      glow
       just
+      sops
     ];
   };
 }

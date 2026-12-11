@@ -1,6 +1,10 @@
+.DS_Store
+.agents/plans
+.agents/worktrees
 .direnv/
 .claude/
 .opencode/
+.pnpm-store
 docs/superpowers
 result
 

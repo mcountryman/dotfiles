@@ -8,6 +8,10 @@
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
+    # WSL
+    nixos-wsl.url = "github:nix-community/NixOS-WSL/main";
+    nixos-wsl.inputs.nixpkgs.follows = "nixpkgs";
+
     # Darwin
     nix-darwin.url = "github:nix-darwin/nix-darwin";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
@@ -37,10 +41,6 @@
     # helix.url = "github:helix-editor/helix";
     # helix.url = "github:helix-editor/helix/079f544260f4f5eaff08104bf07abd57bfb7b611";
     # helix.inputs.nixpkgs.follows = "nixpkgs";
-
-    # LLM agents
-    llm-agents.url = "github:numtide/llm-agents.nix";
-    # llm-agents.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =
@@ -66,6 +66,15 @@
       };
 
       nixosConfigurations = {
+        "wsl" = nixpkgs.lib.nixosSystem {
+          system = "x86_64-linux";
+          modules = [
+            inputs.nixos-wsl.nixosModules.default
+            inputs.self.nixosModules.default
+            ./hosts/wsl
+          ];
+        };
+
         "orbstack" = nixpkgs.lib.nixosSystem {
           system = "aarch64-linux";
           modules = [
